@@ -27,3 +27,6 @@ Model ownership table
 | Toxic Prompt Classification | microsoft/deberta-v3-base |
 | Toxic Prompt Classification | unitary/unbiased-toxic-roberta |
 | Toxic Prompt Classification | textdetox/bert-multilingual-toxicity-classifier |
+
+
+Upload colab notebooks in this repo: /notebooks
