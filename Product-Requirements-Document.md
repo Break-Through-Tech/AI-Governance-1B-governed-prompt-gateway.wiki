@@ -19,11 +19,11 @@ Pre-trained models list.
 Model ownership table
 | Feature | Pre-trained model | Owner | 
 | --------| ----------------- | ------| 
-| Toxic Prompt Detection | 
-| Toxic Prompt Detection |
-| Toxic Prompt Detection |
-| Toxic Prompt Detection |
-| Toxic Prompt Classification |
-| Toxic Prompt Classification |
-| Toxic Prompt Classification |
-| Toxic Prompt Classification |
+| Toxic Prompt Detection | bert-base-uncased |
+| Toxic Prompt Detection | distilbert-base-uncased |
+| Toxic Prompt Detection | unitary/toxic-bert |
+| Toxic Prompt Detection | s-nlp/roberta_toxicity_classifier |
+| Toxic Prompt Classification | roberta-base |
+| Toxic Prompt Classification | microsoft/deberta-v3-base |
+| Toxic Prompt Classification | unitary/unbiased-toxic-roberta |
+| Toxic Prompt Classification | textdetox/bert-multilingual-toxicity-classifier |
