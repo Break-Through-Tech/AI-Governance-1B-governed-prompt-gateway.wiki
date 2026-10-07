@@ -1,3 +1,9 @@
+Updates as of 9/30:
+- Write model metrics here, notebooks uploaded
+- Wasn't able to achieve target metrics
+- Next steps: fine-tuning models, with a goal of better results. Choose best 2 models and then define next steps for model deployment. 
+- One person looks into model deployment and integrating it into a system, one person looks into token reduction feature, one person looks into cache hit-rate feature, present plan of implementation on 10/14. 
+
 Key Features for 9/30 release:
 1. Toxic Prompt Detection (Part 1 of modeling pipeline): a pre-trained model that takes in a user's prompt to the LLM, detects toxicity, and sends the output to the classification feature. 
 - Model type: Binary classification
