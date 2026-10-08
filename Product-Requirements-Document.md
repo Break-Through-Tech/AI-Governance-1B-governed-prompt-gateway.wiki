@@ -1,3 +1,7 @@
+Updates as of 10/7:
+- Achieved model metrics, baseline
+
+
 Updates as of 9/30:
 - Write model metrics here, notebooks uploaded
 - Wasn't able to achieve target metrics
